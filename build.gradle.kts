@@ -14,6 +14,8 @@ dependencies {
     testImplementation("org.junit.jupiter:junit-jupiter")
     testRuntimeOnly("org.junit.platform:junit-platform-launcher")
     implementation("org.assertj:assertj-core:3.27.7")
+    implementation("io.rest-assured:rest-assured:5.0.0")
+    implementation("io.rest-assured:json-path:5.0.0")
 }
 
 // Задача 1: Запуск всех тестов
