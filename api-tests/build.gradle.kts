@@ -19,7 +19,7 @@ dependencies {
     implementation("org.assertj:assertj-core:3.27.7")
 
     // REST Assured (HTTP-запросы к API)
-    implementation("io.rest-assured:rest-assured:5.0.0")
+    implementation("io.rest-assured:rest-assured:5.5.6")
 
     // JsonPath (для работы с JSON внутри ответов)
     implementation("io.rest-assured:json-path:5.0.0")
@@ -35,4 +35,25 @@ dependencies {
 
 tasks.test {
     useJUnitPlatform()
+}
+
+
+// Запускаем только API-тесты
+tasks.register<Test>("apiTest") {
+    description = "Runs only API tests (theme4)"
+    group = "verification"
+
+    testClassesDirs = sourceSets["test"].output.classesDirs
+    classpath = sourceSets["test"].runtimeClasspath
+
+    // Запускаем пакет theme4
+    filter {
+        includeTestsMatching("theme4.*")
+    }
+
+    useJUnitPlatform()
+    testLogging {
+        showStandardStreams = true
+        events("passed", "skipped", "failed")
+    }
 }

@@ -1,7 +1,7 @@
 package smoke;
 
 import assertion.BasicApiAssert;
-import endpoints.GoodsApi;
+import endpoints.GoodsApiExample;
 import io.restassured.response.Response;
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.DisplayName;
@@ -18,7 +18,7 @@ import java.util.Random;
         @Test
         @DisplayName("200")
         void createGood() {
-            Response response = GoodsApi.addGood(goodName, price);
+            Response response = GoodsApiExample.addGood(goodName, price);
             id = response.jsonPath().getInt("data.id");
             BasicApiAssert.assertThat(response)
                     .statusCodeIsEqual(200)
@@ -29,7 +29,7 @@ import java.util.Random;
         @Test
         @DisplayName("400")
         void createGoodWithEmptyName() {
-            Response response = GoodsApi.addGood("", price);
+            Response response = GoodsApiExample.addGood("", price);
             BasicApiAssert.assertThat(response)
                     .statusCodeIsEqual(400);
         }
@@ -38,7 +38,7 @@ import java.util.Random;
             // Запускается автоматически после каждого теста
         void deleteTestData() {
             if (id != null) { // Проверяем, что ID был получен (тест не упал раньше)
-                GoodsApi.deleteGood(id); // Удаляем созданный товар с сервера
+                GoodsApiExample.deleteGood(id); // Удаляем созданный товар с сервера
             }
         }
     }

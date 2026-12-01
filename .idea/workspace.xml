@@ -1,0 +1,267 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="df647f78-6ea3-4850-92ad-bf78bc96421b" name="Changes" comment="webinar 3">
+      <change afterPath="$PROJECT_DIR$/api-tests/src/main/java/endpoints/GoodsApiExample.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api-tests/src/test/java/theme4/AddGoodTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api-tests/src/test/java/theme4/DeleteGoodTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api-tests/src/test/java/theme4/GetGoodByIdTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api-tests/src/test/java/theme4/GetGoodsListTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api-tests/src/test/java/theme4/PatchGoodTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/example/RestAssuredTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/theme4/Task4_1.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/theme4/Task4_2.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/theme4/Task4_3.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/theme4/Task4_4.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/api-tests/build.gradle.kts" beforeDir="false" afterPath="$PROJECT_DIR$/api-tests/build.gradle.kts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/api-tests/src/main/java/endpoints/GoodsApi.java" beforeDir="false" afterPath="$PROJECT_DIR$/api-tests/src/main/java/endpoints/GoodsApi.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/api-tests/src/test/java/ApiTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/api-tests/src/test/java/ApiTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/api-tests/src/test/java/smoke/CreateGoodTests.java" beforeDir="false" afterPath="$PROJECT_DIR$/api-tests/src/test/java/smoke/CreateGoodTests.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ExternalProjectsData">
+    <projectState path="$PROJECT_DIR$">
+      <ProjectState />
+    </projectState>
+  </component>
+  <component name="ExternalProjectsManager">
+    <system id="GRADLE">
+      <state>
+        <task path="$PROJECT_DIR$">
+          <activation />
+        </task>
+        <projects_view>
+          <tree_state>
+            <expand>
+              <path>
+                <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
+                <item name="at-stream05" type="f1a62948:ProjectNode" />
+              </path>
+              <path>
+                <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
+                <item name="at-stream05" type="f1a62948:ProjectNode" />
+                <item name="api-tests" type="2d1252cf:ModuleNode" />
+              </path>
+              <path>
+                <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
+                <item name="at-stream05" type="f1a62948:ProjectNode" />
+                <item name="api-tests" type="2d1252cf:ModuleNode" />
+                <item name="Tasks" type="e4a08cd1:TasksNode" />
+              </path>
+              <path>
+                <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
+                <item name="at-stream05" type="f1a62948:ProjectNode" />
+                <item name="api-tests" type="2d1252cf:ModuleNode" />
+                <item name="Tasks" type="e4a08cd1:TasksNode" />
+                <item name="verification" type="c8890929:TasksNode$1" />
+              </path>
+            </expand>
+            <select />
+          </tree_state>
+        </projects_view>
+      </state>
+    </system>
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;obaslyk&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/obaslyk/at-stream05&quot;,
+    &quot;accountId&quot;: &quot;6102836f-e9b2-48dd-b69f-eef3128d3bad&quot;
+  }
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 2
+}</component>
+  <component name="ProjectId" id="3Mn6BSTDapk3eeacTVgfYp7Rm16" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Gradle.ApiTest.simpleTest.executor": "Run",
+    "Gradle.Build at-stream05.executor": "Run",
+    "Gradle.CreateGoodTest (1).executor": "Run",
+    "Gradle.CreateGoodTest.executor": "Run",
+    "Gradle.CreateGoodTests (1).executor": "Run",
+    "Gradle.CreateGoodTests.createGood.executor": "Run",
+    "Gradle.CreateGoodTests.executor": "Run",
+    "Gradle.at-stream05 [:api-tests:test].executor": "Run",
+    "Gradle.at-stream05 [apiTest].executor": "Run",
+    "JAR Application.oa_at_train_project.executor": "Run",
+    "JUnit.AddGoodTest.testAddGoodWithoutName.executor": "Run",
+    "JUnit.ApiTest.simpleTest.executor": "Run",
+    "JUnit.CreateGoodTests.createGoodWithEmptyName.executor": "Run",
+    "JUnit.CreateGoodTests.executor": "Run",
+    "JUnit.DeleteGoodTest.executor": "Run",
+    "JUnit.GetGoodByIdTest.executor": "Run",
+    "JUnit.GetGoodByIdTest.testGetGoodByIdSuccess.executor": "Run",
+    "JUnit.GetGoodsListTest.executor": "Run",
+    "JUnit.PatchGoodTest.executor": "Run",
+    "JUnit.RestAssuredTest.raTest.executor": "Run",
+    "JUnit.RestAssuredTest.raTest2.executor": "Run",
+    "JUnit.Task4_1.testGetGoodsList1.executor": "Run",
+    "JUnit.Task4_2.testGetGoodsListUsingSpecification.executor": "Run",
+    "JUnit.Task4_3.testCreateGoodAndCheckInList.executor": "Run",
+    "JUnit.Task4_4.testCreateGoodAndCheckListAssertJ.executor": "Run",
+    "JUnit.Task4_4.testGetGoodsList1.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "project.structure.last.edited": "Modules",
+    "project.structure.proportion": "0.0",
+    "project.structure.side.proportion": "0.0",
+    "settings.editor.selected.configurable": "reference.settingsdialog.project.gradle"
+  }
+}]]></component>
+  <component name="RunManager" selected="Gradle.at-stream05 [apiTest]">
+    <configuration name="at-stream05 [apiTest]" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
+      <ExternalSystemSettings>
+        <option name="executionName" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$" />
+        <option name="externalSystemIdString" value="GRADLE" />
+        <option name="scriptParameters" />
+        <option name="taskDescriptions">
+          <list />
+        </option>
+        <option name="taskNames">
+          <list>
+            <option value="apiTest" />
+          </list>
+        </option>
+        <option name="vmOptions" />
+      </ExternalSystemSettings>
+      <ExternalSystemDebugServerProcess>true</ExternalSystemDebugServerProcess>
+      <ExternalSystemReattachDebugProcess>true</ExternalSystemReattachDebugProcess>
+      <ExternalSystemDebugDisabled>false</ExternalSystemDebugDisabled>
+      <DebugAllEnabled>false</DebugAllEnabled>
+      <RunAsTest>false</RunAsTest>
+      <GradleProfilingDisabled>false</GradleProfilingDisabled>
+      <GradleCoverageDisabled>false</GradleCoverageDisabled>
+      <method v="2" />
+    </configuration>
+    <configuration name="DeleteGoodTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="at-stream05.api-tests.test" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="theme4.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="theme4" />
+      <option name="MAIN_CLASS_NAME" value="theme4.DeleteGoodTest" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="GetGoodByIdTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="at-stream05.api-tests.test" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="theme4.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="theme4" />
+      <option name="MAIN_CLASS_NAME" value="theme4.GetGoodByIdTest" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="GetGoodsListTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="at-stream05.api-tests.test" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="theme4.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="theme4" />
+      <option name="MAIN_CLASS_NAME" value="theme4.GetGoodsListTest" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="PatchGoodTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="at-stream05.api-tests.test" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="theme4.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="theme4" />
+      <option name="MAIN_CLASS_NAME" value="theme4.PatchGoodTest" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="oa_at_train_project" type="JarApplication">
+      <option name="JAR_PATH" value="$PROJECT_DIR$/../../OLGA/AT_T1/oa_at_train_project-1.0-SNAPSHOT.jar/oa_at_train_project-1.0-SNAPSHOT.jar" />
+      <option name="WORKING_DIRECTORY" value="E:\OLGA\AT_T1" />
+      <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="true" />
+      <option name="ALTERNATIVE_JRE_PATH" value="corretto-17" />
+      <method v="2" />
+    </configuration>
+    <list>
+      <item itemvalue="Gradle.at-stream05 [apiTest]" />
+      <item itemvalue="JAR Application.oa_at_train_project" />
+      <item itemvalue="JUnit.DeleteGoodTest" />
+      <item itemvalue="JUnit.GetGoodByIdTest" />
+      <item itemvalue="JUnit.GetGoodsListTest" />
+      <item itemvalue="JUnit.PatchGoodTest" />
+    </list>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Gradle.at-stream05 [apiTest]" />
+        <item itemvalue="JUnit.GetGoodByIdTest" />
+        <item itemvalue="JUnit.GetGoodsListTest" />
+        <item itemvalue="JUnit.DeleteGoodTest" />
+        <item itemvalue="JUnit.PatchGoodTest" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="df647f78-6ea3-4850-92ad-bf78bc96421b" name="Changes" comment="" />
+      <created>1795973854915</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1795973854915</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="webinar 3" />
+    <option name="LAST_COMMIT_MESSAGE" value="webinar 3" />
+  </component>
+</project>
